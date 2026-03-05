@@ -153,9 +153,10 @@ a {
 
 .course-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 280px));
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 1.5rem;
   justify-content: start;
+  justify-items: start;
   align-items: stretch;
 }
 
@@ -169,6 +170,8 @@ a {
   display: flex;
   flex-direction: column;
   min-height: 220px;
+  width: 100%;
+  max-width: 280px;
 }
 
 .course-link {
