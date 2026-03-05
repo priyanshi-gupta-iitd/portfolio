@@ -1,0 +1,69 @@
+semesters:
+  - name: "Semester 1"
+    courses:
+      - title: Programming Fundamentals
+        code: CS101
+        slug: programming-fundamentals
+        description: Introduction to programming concepts and problem-solving.
+      - title: Discrete Mathematics
+        code: MA102
+        slug: discrete-mathematics
+        description: Logic, sets, relations, and combinatorics for CS.
+  - name: "Semester 2"
+    courses:
+      - title: Data Structures
+        code: CS201
+        slug: data-structures
+        description: Core data structures, algorithms, and complexity.
+      - title: Computer Organization
+        code: CS202
+        slug: computer-organization
+        description: CPU, memory, and assembly-level programming basics.
+  - name: "Semester 3"
+    courses:
+      - title: Data Structures and Algorithms
+        code: COL106
+        slug: data-structures-and-algorithms
+        description: Advanced data structures, algorithms, and complexity analysis.
+      - title: Digital Logic and Circuit Design
+        code: COL215
+        slug: digital-logic-and-circuit-design
+        description: Boolean logic, combinational circuits, and digital design.
+  - name: "Semester 4"
+    courses:
+      - title: Computer Architecture
+        code: COL216
+        slug: computer-architecture
+        description: Processor design, memory hierarchy, and performance.
+      - title: Programming Languages
+        code: COL225
+        slug: programming-languages
+        description: Language paradigms, semantics, and implementation.
+      - title: Design Practices
+        code: COP290
+        slug: design-practices
+        description: Software design, engineering practices, and teamwork.
+  - name: "Semester 5"
+    courses:
+      - title: Artificial Intelligence
+        code: COL333
+        slug: artificial-intelligence
+        description: Search, reasoning, and machine learning foundations.
+      - title: Computer Networks
+        code: COL334
+        slug: computer-networks
+        description: Network protocols, layering, and distributed communication.
+  - name: "Semester 6"
+    courses:
+      - title: Operating Systems
+        code: COL331
+        slug: operating-systems
+        description: Processes, memory, concurrency, and file systems.
+      - title: Parallel and Distributed Programming
+        code: COL380
+        slug: parallel-and-distributed-programming
+        description: Parallel models, synchronization, and distributed systems.
+      - title: Computer Vision
+        code: COL780
+        slug: computer-vision
+        description: Image formation, features, and visual recognition.
