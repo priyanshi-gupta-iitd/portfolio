@@ -1,0 +1,21 @@
+semesters:
+  - name: "Semester 1"
+    courses:
+      - title: Programming Fundamentals
+        code: CS101
+        slug: programming-fundamentals
+        description: Introduction to programming concepts and problem-solving.
+      - title: Discrete Mathematics
+        code: MA102
+        slug: discrete-mathematics
+        description: Logic, sets, relations, and combinatorics for CS.
+  - name: "Semester 2"
+    courses:
+      - title: Data Structures
+        code: CS201
+        slug: data-structures
+        description: Core data structures, algorithms, and complexity.
+      - title: Computer Organization
+        code: CS202
+        slug: computer-organization
+        description: CPU, memory, and assembly-level programming basics.
