@@ -6,4 +6,12 @@ course_code: COL106
 permalink: /courses/data-structures-and-algorithms/
 ---
 
-List labs, coding assignments, and your final data structures and algorithms project on this page.
+## Projects
+
+### Balanced Search Trees Toolkit
+- [GitHub Repo](https://github.com/your-username/col106-balanced-search-trees)
+- Implemented AVL and red-black trees with benchmarking utilities.
+
+### Graph Algorithms Visualizer
+- [GitHub Repo](https://github.com/your-username/col106-graph-visualizer)
+- Built a visual explorer for BFS, DFS, and shortest-path algorithms.

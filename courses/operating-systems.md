@@ -6,4 +6,12 @@ course_code: COL331
 permalink: /courses/operating-systems/
 ---
 
-List OS labs, kernel assignments, and your final project on this page.
+## Projects
+
+### Unix Shell
+- [GitHub Repo](https://github.com/your-username/col331-unix-shell)
+- Built a shell with job control, pipelines, and I/O redirection.
+
+### Virtual Memory Lab
+- [GitHub Repo](https://github.com/your-username/col331-virtual-memory)
+- Implemented page replacement strategies and performance tests.

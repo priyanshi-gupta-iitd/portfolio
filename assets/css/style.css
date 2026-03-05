@@ -8,6 +8,9 @@ body {
   color: #1f2937;
   background: #f8fafc;
   line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
 a {
@@ -57,6 +60,7 @@ a {
 
 .site-content {
   padding: 2.5rem 0 4rem;
+  flex: 1;
 }
 
 .hero {
@@ -149,8 +153,10 @@ a {
 
 .course-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(240px, 280px));
   gap: 1.5rem;
+  justify-content: start;
+  align-items: stretch;
 }
 
 .course-code {
@@ -159,9 +165,16 @@ a {
   margin: 0.5rem 0;
 }
 
+.course-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 220px;
+}
+
 .course-link {
   display: inline-block;
-  margin-top: 1rem;
+  margin-top: auto;
+  padding-top: 1rem;
   font-weight: 600;
   color: #2563eb;
 }

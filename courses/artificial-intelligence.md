@@ -6,4 +6,12 @@ course_code: COL333
 permalink: /courses/artificial-intelligence/
 ---
 
-List AI assignments, experiments, and your final project on this page.
+## Projects
+
+### Gridworld Planner
+- [GitHub Repo](https://github.com/your-username/col333-gridworld)
+- Implemented A* search with heuristic comparisons and metrics.
+
+### Digit Classifier
+- [GitHub Repo](https://github.com/your-username/col333-digit-classifier)
+- Built a baseline MLP classifier with evaluation scripts.

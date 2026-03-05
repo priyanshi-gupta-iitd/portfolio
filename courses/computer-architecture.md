@@ -6,4 +6,12 @@ course_code: COL216
 permalink: /courses/computer-architecture/
 ---
 
-List labs, architecture assignments, and your final project on this page.
+## Projects
+
+### Pipelined CPU Simulator
+- [GitHub Repo](https://github.com/your-username/col216-pipeline-sim)
+- Simulated a 5-stage pipeline with hazard detection and forwarding.
+
+### Cache Design Study
+- [GitHub Repo](https://github.com/your-username/col216-cache-study)
+- Analyzed cache organizations and plotted hit/miss performance.
